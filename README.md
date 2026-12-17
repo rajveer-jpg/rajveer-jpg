@@ -4,7 +4,7 @@
 
 ## About me
 
-I’m an automation developer in Noida, India, with a background in mechanical engineering. I use n8n and JavaScript to connect business apps. I automate routine checks and leave decisions like posting an invoice or sending a refund reply to your team.
+I’m an automation developer in Noida, India,I use n8n and JavaScript to connect business apps. I automate routine checks and leave decisions like posting an invoice or sending a refund reply to your team.
 
 ## What I can automate for you
 
