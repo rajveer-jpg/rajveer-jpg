@@ -15,7 +15,7 @@ I’m an automation developer in Noida, India, I use n8n and JavaScript to conne
 
 ## Tech stack
 
-![n8n](https://img.shields.io/badge/n8n-12665E?style=flat&logo=n8n&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-27384A?style=flat&logo=javascript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-27384A?style=flat&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-27384A?style=flat&logo=react&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-27384A?style=flat&logo=sqlite&logoColor=white) ![Shopify](https://img.shields.io/badge/Shopify-12665E?style=flat&logo=shopify&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-12665E?style=flat&logo=n8n&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-27384A?style=flat&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-27384A?style=flat&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-27384A?style=flat&logo=rust&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-27384A?style=flat&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-27384A?style=flat&logo=react&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-27384A?style=flat&logo=sqlite&logoColor=white) ![Shopify](https://img.shields.io/badge/Shopify-12665E?style=flat&logo=shopify&logoColor=white)
 
 ## Featured projects
 
